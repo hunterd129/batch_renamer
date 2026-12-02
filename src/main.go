@@ -180,7 +180,7 @@ func main() {
 	fmt.Println("Changes to be made:")
 
 	for count, file := range files {
-		index := count + 1
+		index := count
 		finalName := fmt.Sprintf("%s-%0*d%s", prefix, padding, index, file.ext)
 
 		pair := RenamePair{
